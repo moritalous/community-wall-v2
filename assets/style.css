@@ -1,0 +1,21 @@
+:root{--clay:#D97757;--ink:#141413;--ivory:#FAF9F5}
+html,body{height:100%;margin:0;background:var(--ink);overflow:hidden}
+body{font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;color:var(--ivory)}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;background:var(--clay)}
+#stage::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.14),rgba(0,0,0,0) 60%),radial-gradient(ellipse at 50% 120%,rgba(20,20,19,.35),rgba(0,0,0,0) 55%)}
+.col{position:absolute;top:0;width:420px;will-change:transform}
+.wrap{width:420px;margin-bottom:36px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(20,20,19,.28);background:#fff;min-height:120px}
+.twitter-tweet,.twitter-tweet-rendered{margin:0!important}
+#fadeT,#fadeB{position:absolute;left:0;right:0;pointer-events:none;z-index:3}
+#fadeT{top:0;height:150px;background:linear-gradient(var(--clay),rgba(217,119,87,0))}
+#fadeB{bottom:76px;height:150px;background:linear-gradient(rgba(217,119,87,0),var(--clay))}
+#bar{position:absolute;left:0;right:0;bottom:0;height:76px;background:var(--ink);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 64px;box-sizing:border-box}
+#bar .tag{font-weight:700;font-size:30px;letter-spacing:.02em}
+#bar .tag b{color:var(--clay)}
+#bar .meta{font-size:22px;color:#b0aea5;letter-spacing:.06em}
+#msg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;z-index:9;font-size:34px;text-align:center}
+#msg small{font-size:20px;color:#fff;opacity:.85}
+#msg textarea{width:900px;height:200px;font-size:16px;border-radius:10px;border:0;padding:12px}
+#msg button{font-size:22px;padding:8px 24px;border-radius:8px;border:0;cursor:pointer}
+#hint{position:fixed;left:50%;top:14px;transform:translateX(-50%);font-size:13px;background:rgba(20,20,19,.78);color:var(--ivory);padding:6px 12px;border-radius:6px;transition:opacity .6s;z-index:20;pointer-events:none}
+#hint.off{opacity:0}
