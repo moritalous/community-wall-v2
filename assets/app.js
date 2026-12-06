@@ -35,6 +35,9 @@ function makeSet(list){const s=document.createElement('div');
   return s}
 async function start(d){
   if(d.tag)document.getElementById('tag').textContent=d.tag;if(d.sub)document.getElementById('sub').textContent=d.sub;
+  const mx=QS.get('max'),MAX=mx==='all'?Infinity:(parseInt(mx,10)>0?parseInt(mx,10):40);
+  d.posts.sort((x,y)=>BigInt(y.id)>BigInt(x.id)?1:-1);
+  d.posts=d.posts.slice(0,MAX);
   if(!d.posts.length){msg.textContent='投稿が空でした';return}
   msg.textContent='投稿を読み込み中…';await ready();
   document.getElementById('count').textContent='全 '+d.posts.length+' 件の投稿';
