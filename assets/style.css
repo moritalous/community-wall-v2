@@ -19,3 +19,6 @@ body{font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;color:va
 #msg button{font-size:22px;padding:8px 24px;border-radius:8px;border:0;cursor:pointer}
 #hint{position:fixed;left:50%;top:14px;transform:translateX(-50%);font-size:13px;background:rgba(20,20,19,.78);color:var(--ivory);padding:6px 12px;border-radius:6px;transition:opacity .6s;z-index:20;pointer-events:none}
 #hint.off{opacity:0}
+#qr{position:absolute;right:48px;bottom:104px;z-index:7;width:236px;padding:16px 16px 14px;box-sizing:border-box;background:#fff;border-radius:22px;box-shadow:0 12px 36px rgba(20,20,19,.4);text-align:center;color:var(--ink)}
+#qr img{display:block;width:204px;height:204px;margin:0 auto}
+#qr span{display:block;margin-top:6px;font-size:22px;font-weight:700;letter-spacing:.04em}
